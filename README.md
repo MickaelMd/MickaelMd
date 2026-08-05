@@ -1,5 +1,5 @@
 <h1 align="center">Salut 👋, moi c'est Mickaël Marchand</h1>
-<p align="center">🎯 Développeur Web en formation</p>
+<p align="center">Développeur Web</p>
 
 ---
 
