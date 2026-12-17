@@ -15,13 +15,6 @@ Développeur web junior, diplômé **Concepteur Développeur d'Applications (CDA
 
 **À la recherche d'un poste de concepteur développeur d'applications.**
 
-## Projets
-
-| Projet | Description | Stack |
-|---|---|---|
-| [The District](https://github.com/MickaelMd/The-District-Symfony) | Gestion de restaurant | Symfony, API Platform, MariaDB |
-| [Ametis Live Map](https://github.com/MickaelMd/Ametis-Live-Map) | Bus d'Amiens en temps réel | Node.js, Leaflet |
-| [Green Village](https://github.com/MickaelMd/CDA-Green-Village) | E-commerce d'instruments de musique | Symfony, React, Docker |
 
 ## Compétences
 
