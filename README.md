@@ -94,10 +94,4 @@ Développeur web junior, diplômé **Concepteur Développeur d'Applications (CDA
 
 Merise, UML, maquettage, analyse des besoins, approche agile, API REST, accessibilité et UX/UI, notions de sécurité applicative.
 
-## Expérience
 
-**Vizualee** (sept. à déc. 2025, télétravail) : application web de gestion d'événements avec React et Next.js, de la conception à la mise en production.
-
-## En dehors du code
-
-Musique, jeux vidéo et technologie.
